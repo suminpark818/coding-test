@@ -1,4 +1,4 @@
-# 242. Valid Anagram
+# 242. Valid Anagram [Link](https://leetcode.com/problems/valid-anagram?envType=problem-list-v2&envId=22fmu8yh)
 
 - **Difficulty (난이도)**: Easy
 - **Key concepts (핵심 개념)**: [Hash Map & Counter](../concepts/hash-map-counter.md), [Time Complexity (시간복잡도)](../concepts/time-complexity.md)
