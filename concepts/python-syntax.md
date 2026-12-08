@@ -43,6 +43,16 @@ for x in nums:                 # values (값)
 for i in range(len(nums)):     # indices → nums[i] (인덱스)
 for i, x in enumerate(nums):   # both (둘 다)
 ```
+## `list.index(x)` Returns the First Match Only (첫 번째 위치만 반환)
+```python
+nums = [3, 3]
+nums.index(3)    # 0 — always the first one (항상 첫 번째)
+```
+- Duplicates → wrong index. It's also O(n) (scans the list)
+  - 중복 값이 있으면 엉뚱한 인덱스. 게다가 O(n) (리스트를 훑음)
+- Need the index? Loop with `enumerate` instead
+  - 인덱스가 필요하면 `enumerate`로 돌기
 
 ## Related Problems (관련 문제)
 - [217. Contains Duplicate](../problems/0217-contains-duplicate.md)
+- [1. Two Sum](../problems/0001-two-sum.md)
