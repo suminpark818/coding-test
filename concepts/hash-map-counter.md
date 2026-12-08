@@ -37,3 +37,4 @@ Counter("ab") == Counter("ba")   # True
 
 ## Related Problems (관련 문제)
 - [242. Valid Anagram](../problems/0242-valid-anagram.md)
+- [1. Two Sum](../problems/0001-two-sum.md)
