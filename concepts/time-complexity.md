@@ -31,5 +31,9 @@ for x in nums:
 → `some_list`를 set으로 바꾸면 O(n)
 
 ## Related Problems (관련 문제)
+- [1. Two Sum](../problems/0001-two-sum.md): nested loops O(n²) → dict O(n)
+  - 이중 반복문 O(n²) → dict로 O(n)
 - [217. Contains Duplicate](../problems/0217-contains-duplicate.md): nested loops O(n²) → set O(n)
   - 이중 반복문 O(n²) → set으로 O(n)
+- [242. Valid Anagram](../problems/0242-valid-anagram.md): sort O(n log n) vs counting O(n)
+  - 정렬 O(n log n) vs 개수 세기 O(n)
