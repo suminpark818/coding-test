@@ -52,6 +52,7 @@ nums.index(3)    # 0 — always the first one (항상 첫 번째)
   - 중복 값이 있으면 엉뚱한 인덱스. 게다가 O(n) (리스트를 훑음)
 - Need the index? Loop with `enumerate` instead
   - 인덱스가 필요하면 `enumerate`로 돌기
+  - 
 ## Check the LeetCode Language (LeetCode 언어 확인)
 If the template looks like `class Solution { public: ... };` it's **C++**, not Python. Switch the dropdown to **Python3**.
 
@@ -63,7 +64,14 @@ If the template looks like `class Solution { public: ... };` it's **C++**, not P
 | `result = []` | `List<String> list = new ArrayList<>();` |
 | Case-sensitive: `strs` ≠ `Strs` | (same / 동일) |
 
+## `.` vs `,` (점 vs 쉼표)
+```python
+count.get(c, 0)   # ✅ dot: call get ON count (count의 get 메서드 호출)
+count,get(c, 0)   # ❌ comma: makes a tuple (count, get(...)) → NameError: get
+```
+
 ## Related Problems (관련 문제)
 - [217. Contains Duplicate](../problems/0217-contains-duplicate.md)
 - [1. Two Sum](../problems/0001-two-sum.md)
 - [49. Group Anagrams](../problems/0049-group-anagrams.md)
+- [347. Top K Frequent Elements](../problems/0347-top-k-frequent-elements.md)
