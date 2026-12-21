@@ -27,6 +27,41 @@ c['z']                   # 0 (missing key → 0, no error / 없는 키도 에러
 c.most_common(1)         # [('a', 3)] most frequent (가장 많은 것)
 Counter("ab") == Counter("ba")   # True
 ```
+## Pattern: Value → Index (패턴: 값 → 인덱스)
+A dict can remember **where** a value was seen, not just how many.
+
+dict는 개수뿐 아니라 값을 **어디서** 봤는지도 기억할 수 있다.
+```python
+seen = {}
+for i, x in enumerate(nums):
+    if target - x in seen:          # partner already seen? (짝을 이미 봤나?)
+        return [seen[target - x], i]
+    seen[x] = i                     # remember my position (내 위치 기록)
+```
+
+## Pattern: Grouping with `defaultdict(list)` (패턴: 묶기)
+Key = what members of a group share; value = list of members.
+
+키 = 같은 그룹이 공유하는 값, 값 = 그룹 멤버 리스트.
+```python
+from collections import defaultdict
+
+groups = defaultdict(list)      # missing key → [] automatically (없는 키 → 자동으로 [])
+for s in ["eat", "tea", "tan"]:
+    groups["".join(sorted(s))].append(s)
+# {'aet': ['eat', 'tea'], 'ant': ['tan']}
+```
+Plain dict version (일반 dict 버전): `groups.setdefault(key, []).append(s)`
+
+## What Can Be a Key? (키가 될 수 있는 것)
+| Type | Key OK? |
+|---|---|
+| `int`, `str`, `tuple` | ✅ |
+| `list`, `dict`, `set` | ❌ `TypeError: unhashable type` |
+
+Need a list as a key? Convert it: `tuple(lst)` or `"".join(lst)`
+
+리스트를 키로 쓰려면 튜플이나 문자열로 변환.
 
 ## dict vs set
 | | set | dict / Counter |
