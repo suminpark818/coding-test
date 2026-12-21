@@ -37,3 +37,5 @@ for x in nums:
   - 이중 반복문 O(n²) → set으로 O(n)
 - [242. Valid Anagram](../problems/0242-valid-anagram.md): sort O(n log n) vs counting O(n)
   - 정렬 O(n log n) vs 개수 세기 O(n)
+- [347. Top K Frequent Elements](../problems/0347-top-k-frequent-elements.md): sort O(n log n) → bucket sort O(n)
+  - 정렬 O(n log n) → 버킷 정렬 O(n)
