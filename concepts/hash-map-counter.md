@@ -25,8 +25,13 @@ c = Counter("anagram")   # {'a': 3, 'n': 1, ...}
 c['a']                   # 3
 c['z']                   # 0 (missing key → 0, no error / 없는 키도 에러 X)
 c.most_common(1)         # [('a', 3)] most frequent (가장 많은 것)
+c.most_common(2)         # [('a', 3), ('n', 1)] → list of (value, count) tuples
+[x for x, f in c.most_common(2)]   # ['a', 'n'] values only (값만)
+for x, f in c.items():   # loop over (value, count) pairs (값, 개수 쌍으로 돌기)
+    ...
 Counter("ab") == Counter("ba")   # True
 ```
+
 ## Pattern: Value → Index (패턴: 값 → 인덱스)
 A dict can remember **where** a value was seen, not just how many.
 
@@ -73,3 +78,5 @@ Need a list as a key? Convert it: `tuple(lst)` or `"".join(lst)`
 ## Related Problems (관련 문제)
 - [242. Valid Anagram](../problems/0242-valid-anagram.md)
 - [1. Two Sum](../problems/0001-two-sum.md)
+- [49. Group Anagrams](../problems/0049-group-anagrams.md)
+- [347. Top K Frequent Elements](../problems/0347-top-k-frequent-elements.md)
